@@ -2,7 +2,7 @@ import { IoIosMail } from "react-icons/io";
 import { FaLinkedin, FaFileAlt } from "react-icons/fa";
 import { FaGithub } from "react-icons/fa6";
 import { GoDot } from "react-icons/go";
-import ThemeToggle from "./themeToggle";
+import ThemeToggle from "./ThemeToggle";
 
 function Hero(){
     return (
