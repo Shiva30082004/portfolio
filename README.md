@@ -25,6 +25,12 @@ My personal developer portfolio showcasing my education, professional experience
 
 Designed for deployment on Vercel with continuous deployment through GitHub.
 
+## Acknowledgments
+
+- [React Bits](https://reactbits.dev/) — Animated backgrounds and UI components. [Official License Notice](https://github.com/DavidHDev/react-bits/blob/main/LICENSE.md)
+- [shadcn/ui](https://ui.shadcn.com/) — UI components and styling foundation. [Official License Notice](https://github.com/shadcn-ui/ui/blob/main/LICENSE.md)
+- [React Icons](https://react-icons.github.io/react-icons/) — Icon library. [Official License Notice](https://github.com/react-icons/react-icons/blob/master/LICENSE)
+
 ## Author
 
 **Shiv Bhavsar**
