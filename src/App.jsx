@@ -1,5 +1,5 @@
 import Aurora from './components/Aurora';
-import CertificateList from './components/certificateList';
+import CertificateList from './components/CertificateList';
 import Education from './components/Education';
 import Experience from './components/Experience';
 import Footer from './components/Footer';
