@@ -10,7 +10,7 @@ function CertificateList(){
                 <div className="flex flex-col">
                     <Certificate logo={udemyLogo} name="Backend Development with C# and .NET" year="2026"/>
                     <Certificate logo={udemyLogo} name="Full-Stack Web Development Bootcamp" year="2025"/>
-                    <Certificate logo={azureLogo} name="AZ-900 : Microsoft Certified Azure Fundamentals" year="Exp. Jan`27" inProgress={1} />
+                    <Certificate logo={azureLogo} name="AZ-900 : Microsoft Certified Azure Fundamentals" year="ETC Jan`27" inProgress={1} />
                 </div>
             </div>
             <hr />

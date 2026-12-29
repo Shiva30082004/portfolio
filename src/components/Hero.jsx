@@ -1,7 +1,7 @@
 import { IoIosMail } from "react-icons/io";
 import { FaLinkedin, FaFileAlt } from "react-icons/fa";
 import { FaGithub } from "react-icons/fa6";
-import { GoDot } from "react-icons/go";
+// import { GoDot } from "react-icons/go";
 import ThemeToggle from "./ThemeToggle";
 
 function Hero(){
@@ -19,7 +19,7 @@ function Hero(){
             </div>
             <div className="flex flex-col sm:flex-row sm:justify-between sm:items-center gap-3">
                 <div>
-                    <p className="flex flex-row items-center gap-1 sm:gap-2 text-sm sm:text-base">Software Engineer <GoDot /> AI/ML Engineer <GoDot /> Full Stack Developer</p>
+                    <p className="flex flex-row items-center gap-1 sm:gap-2 text-sm sm:text-base">Software Engineer &nbsp; • &nbsp; AI/ML Engineer &nbsp; • &nbsp; Full Stack Developer</p>
                 </div>
                 <div className="flex gap-3 items-center text-lg text-foreground-2">
                     <a  href="mailto:shivbhavsar03@gmail.com"
