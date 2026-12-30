@@ -47,7 +47,7 @@ function Hero(){
                     >
                         <FaGithub />
                     </a>
-                    <a  href="/Bhavsar.Shiv.pdf"
+                    <a  href="/Resume.Shiv.pdf"
                         target="_blank"
                         rel="noopener noreferrer"
                         aria-label="Resume"
